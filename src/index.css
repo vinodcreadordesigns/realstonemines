@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@300;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Saira:wght@300;400&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Eurostile Local';
+  src: url('/fonts/eurostile-condensed-bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+
+@layer base {
+  body { @apply font-sans text-body bg-white overflow-x-hidden; }
+  h1, h2, h3 { @apply font-head text-ink leading-tight; }
+}
+
+.wrap { @apply max-w-6xl mx-auto px-5; }
+.btn { @apply inline-block rounded-full px-6 py-3 font-bold bg-blue text-white transition hover:bg-deep hover:-translate-y-0.5; }
+.btn2 { @apply bg-white text-deep border border-blue hover:bg-mist; }
+.wm { position: fixed; inset: 0; z-index: -1; background: url(/img/sketch.webp) center bottom / min(1100px, 160%) no-repeat; opacity: .09; filter: grayscale(1) contrast(4); }
+.field { @apply w-full rounded-lg border border-steel/50 bg-white p-3 focus:outline-2 focus:outline-blue; }
+
+@keyframes slide { to { transform: translateX(-50%); } }
+.marquee { animation: slide 25s linear infinite; }
+.marquee:hover { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .marquee { animation: none; } }
+
+.grad { background: linear-gradient(90deg, #292929, #064C76 30%, #08669F 65%, #92999F); -webkit-background-clip: text; background-clip: text; color: transparent; padding-bottom: .1em; }

@@ -1,0 +1,4 @@
+import {Page} from '../components/common/Blocks'
+export default function OurTeam(){return <Page title="Team and Management" lead="People behind every pour" text="Our leadership, operations, technical and safety teams.">
+ <section className="wrap py-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">{[['Santosh Jadhav','Director'],['Name to be added','Operations Head'],['Name to be added','Technical Head'],['Name to be added','Safety and Quality Head']].map(([n,d])=><div key={d} className="rounded-3xl border border-mist bg-white p-6 text-center transition hover:-translate-y-2 hover:shadow-xl"><div className="w-24 h-24 mx-auto rounded-full bg-gradient-to-br from-deep to-steel text-white grid place-items-center text-3xl font-head">{d[0]}</div><h3 className="mt-4">{n}</h3><p className="text-blue font-bold">{d}</p><p className="text-sm mt-2">Short profile to be added.</p></div>)}</section>
+</Page>}
